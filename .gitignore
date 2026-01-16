@@ -1,0 +1,7 @@
+*.xml
+
+#Java
+*.class
+
+#Intellij
+*.iml
